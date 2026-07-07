@@ -36,4 +36,5 @@ Thumbs.db
 
 # Build Artifacts & PDF Outputs
 *.pdf
+!/public/Guia_Entrenamiento_IA.pdf
 /custom_cvs/

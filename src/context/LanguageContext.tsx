@@ -68,6 +68,9 @@ export interface TranslationSchema {
   consultingModel2Desc: string;
   consultingCTABtn: string;
   consultingWhatsAppMsg: string;
+  consultingLeadMagnetTitle: string;
+  consultingLeadMagnetDesc: string;
+  consultingLeadMagnetBtn: string;
   projects: ProjectData[];
   experience: ExperienceData[];
 }
@@ -173,7 +176,10 @@ const translations: Record<Language, TranslationSchema> = {
     consultingModel2Title: 'Implementación Completa (Yo desarrollo por ti)',
     consultingModel2Desc: 'Si prefieres delegar todo el proceso o no cuentas con personal técnico en tu negocio, me encargo de programar, probar y desplegar la solución a medida lista para operar.',
     consultingCTABtn: 'Agenda una Sesión de Diagnóstico Gratis',
-    consultingWhatsAppMsg: 'Hola Edixon, vengo de tu web. Me interesa agendar una sesión de diagnóstico para mi negocio.'
+    consultingWhatsAppMsg: 'Hola Edixon, vengo de tu web. Me interesa agendar una sesión de diagnóstico para mi negocio.',
+    consultingLeadMagnetTitle: 'Descarga la Guía de Arquitectura de IA',
+    consultingLeadMagnetDesc: 'Aprende detalladamente cómo conectar modelos de Inteligencia Artificial a las bases de datos y sistemas de tu empresa sin quemar tu presupuesto.',
+    consultingLeadMagnetBtn: 'Descargar Guía Gratuita (PDF)'
   },
   en: {
     navHome: 'Home',
@@ -275,7 +281,10 @@ const translations: Record<Language, TranslationSchema> = {
     consultingModel2Title: 'Bespoke Implementation (Done-For-You)',
     consultingModel2Desc: 'If you prefer to delegate the entire process or do not have an internal development team, I handle the programming, testing, and deploying of the custom solution.',
     consultingCTABtn: 'Schedule a Free Diagnostics Session',
-    consultingWhatsAppMsg: 'Hi Edixon, I came from your website. I am interested in scheduling a free diagnostics session for my business.'
+    consultingWhatsAppMsg: 'Hi Edixon, I came from your website. I am interested in scheduling a free diagnostics session for my business.',
+    consultingLeadMagnetTitle: 'Download the AI Architecture Guide',
+    consultingLeadMagnetDesc: 'Learn in detail how to connect Artificial Intelligence models to your business databases and core systems without burning your budget.',
+    consultingLeadMagnetBtn: 'Download Free Guide (PDF)'
   }
 };
 

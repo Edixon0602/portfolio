@@ -10,6 +10,7 @@ import {
  ArrowRight,
  Activity,
  Globe,
+ Download,
 } from "lucide-react";
 
 interface ConsultingPageProps {
@@ -239,6 +240,31 @@ export const ConsultingPage: React.FC<ConsultingPageProps> = ({
       </a>
      </div>
     </div>
+
+    {/* PDF Download Lead Magnet Card */}
+    <div className="bento-card p-8 md:p-12 text-center max-w-3xl mx-auto border-accent-lavender/30 relative overflow-hidden group mt-12">
+     <div className="absolute -top-12 -right-12 w-40 h-40 bg-accent-lavender/5 blur-[80px] rounded-full group-hover:bg-accent-lavender/10 transition-colors"></div>
+     <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent-mint/5 blur-[80px] rounded-full group-hover:bg-accent-mint/10 transition-colors"></div>
+     
+     <div className="relative z-10">
+      <h3 className="text-2xl md:text-3xl font-extrabold text-white mb-4">
+       {t.consultingLeadMagnetTitle}
+      </h3>
+      <p className="text-sm text-white max-w-xl mx-auto mb-8 font-light">
+       {t.consultingLeadMagnetDesc}
+      </p>
+
+      <a
+       href="/Guia_Entrenamiento_IA.pdf"
+       download="Guia_Entrenamiento_IA.pdf"
+       className="inline-flex items-center gap-2.5 px-8 py-4 bg-accent-lavender text-black font-bold text-xs uppercase tracking-wider rounded-full hover:scale-105 transition-all shadow-[0_5px_20px_rgba(194,164,255,0.3)] hover:shadow-[0_8px_25px_rgba(194,164,255,0.4)]"
+      >
+       <Download className="w-4 h-4 text-black" />
+       {t.consultingLeadMagnetBtn}
+      </a>
+     </div>
+    </div>
+
    </div>
   </div>
  );
