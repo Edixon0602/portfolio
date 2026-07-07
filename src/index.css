@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #0d0d12;
+  --accent-mint: #00f5c3;
+  --accent-lavender: #c2a4ff;
+  --text-primary: #ffffff;
+  --text-muted: #b8b8cc;
+  --grid-color: rgba(255, 255, 255, 0.02);
+  
+  font-family: 'Geist', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  margin: 0;
+  font-size: 17px;
+  font-weight: 450;
+}
+
+/* Background grid mesh */
+.mesh-grid {
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* Typography styles */
+.italic-serif {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent-lavender);
+}
+
+/* Bento card base */
+.bento-card {
+  background: rgba(13, 13, 18, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  border-radius: 24px;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.bento-card:hover {
+  border-color: rgba(0, 245, 195, 0.2);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 245, 195, 0.05);
+}
+
+/* 3D Flip Card classes */
+.card-3d-container {
+  perspective: 1000px;
+}
+
+.card-3d-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.card-3d-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-3d-front, .card-3d-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 24px;
+}
+
+.card-3d-back {
+  transform: rotateY(180deg);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: rgba(194, 164, 255, 0.2);
+  border: 2px solid var(--bg-secondary);
+  transition: background 0.3s;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-lavender);
+}
+
+/* Liquid Morphing Animation */
+@keyframes morph {
+  0% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+  50% {
+    border-radius: 30% 60% 70% 30% / 50% 60% 30% 70%;
+  }
+  100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+}
+
+.liquid-profile {
+  animation: morph 8s ease-in-out infinite;
+  background-size: cover;
+  background-position: center;
+  transition: all 0.5s ease-in-out;
+}
+
+.liquid-profile:hover {
+  border-radius: 50% !important;
+  box-shadow: 0 0 50px rgba(0, 245, 195, 0.25);
+}
+
+/* Typography Accessibility Overrides for Higher Readability */
+p, li {
+  font-weight: 450;
+  line-height: 1.6;
+}
+
+.text-xs {
+  font-size: 0.85rem !important;
+  font-weight: 500 !important;
+}
+
+.text-sm {
+  font-size: 0.95rem !important;
+  font-weight: 450 !important;
+}
+
+.text-base {
+  font-size: 1.05rem !important;
+  font-weight: 450 !important;
+}
+
+.text-lg {
+  font-size: 1.15rem !important;
+  font-weight: 450 !important;
+}
+
+.font-light {
+  font-weight: 400 !important;
+}
+
+.font-normal {
+  font-weight: 500 !important;
+}
+
