@@ -7,6 +7,7 @@ export interface ProjectData {
   subtitle: string;
   detail: string;
   stack: string[];
+  link?: string;
 }
 
 export interface ExperienceData {
@@ -58,6 +59,7 @@ export interface TranslationSchema {
   projShowcasePoint2: string;
   projShowcasePoint3: string;
   projShowcaseFooter: string;
+  projShowcaseViewLink: string;
   navConsulting: string;
   consultingTitle: string;
   consultingSubtitle: string;
@@ -82,26 +84,26 @@ const translations: Record<Language, TranslationSchema> = {
     navExperience: 'Experiencia',
     navProjects: 'Proyectos',
     navContact: 'Contacto',
-    heroTitle: 'Construyendo sistemas automatizados y aplicaciones web de alto rendimiento.',
-    heroSubtitle: 'Desarrollador Web especializado en automatización de procesos y soluciones full-stack.',
-    heroBio: 'Con más de 6.5 años de experiencia, conecto el desarrollo frontend con arquitecturas backend robustas, integrando modelos de Inteligencia Artificial y pipelines autónomos para eliminar ineficiencias operativas.',
-    heroViewProjects: 'Ver proyectos',
+    heroTitle: 'Construyo software robusto y automatizo procesos operativos.',
+    heroSubtitle: 'Desarrollador Full-Stack especializado en WordPress Avanzado, Laravel y automatización.',
+    heroBio: 'Transformo tareas manuales en flujos de trabajo autónomos y diseño arquitecturas web que escalan. Integro sistemas complejos (CRMs, pasarelas de pago, IA) para que los negocios operen de forma eficiente.',
+    heroViewProjects: 'Ver Trabajo',
     availableTag: 'Valencia, Venezuela',
     aboutTitle: 'Sobre Mí',
     aboutSubtitle: 'CONÓCEME UN POCO MÁS',
-    aboutBio: '¡Hola! Soy Edixon Serrano. A lo largo de mi trayectoria me he especializado en la creación de software robusto, escalable y con un fuerte enfoque en la automatización de procesos operativos. Me divierte resolver problemas lógicos complejos en el backend, diseñar APIs limpias y materializar interfaces web refinadas en el frontend. Fuera de las líneas de código, finjo ser un multiinstrumentista en entrenamiento: me encanta cantar (principalmente bajo la ducha) y le meto las manos a la guitarra, el bajo y el cuatro venezolano.',
+    aboutBio: 'Soy Edixon Serrano, un desarrollador que disfruta resolviendo problemas de negocio a través de la tecnología. Me especializo en arquitecturas backend sólidas (PHP/Laravel) y poseo un profundo dominio de WordPress (desarrollo de temas/plugins a medida, manipulación de hooks y estructuras complejas con ACF Pro). Mi verdadero superpoder es la automatización: conecto APIs, bases de datos y modelos de IA para eliminar la fricción operativa. Cuando no estoy escribiendo código, estoy intentando dominar la guitarra, el bajo o el cuatro venezolano (con distintos niveles de éxito).',
     experienceTitle: 'Trayectoria',
     experienceSubtitle: 'EXPERIENCIA PROFESIONAL',
     projectsTitle: 'Proyectos',
     projectsSubtitle: 'CASOS DE ESTUDIO DESTACADOS',
     bentoPhilosophyTitle: 'ENFOQUE HUMANO',
-    bentoPhilosophyQuote: 'Calma y resolución bajo presión.',
-    bentoPhilosophyDesc: 'Me considero una persona resolutiva y paciente. Disfruto compartiendo mis conocimientos con otros desarrolladores y mantengo la cabeza fría y enfocada durante situaciones de estrés o incidentes técnicos.',
+    bentoPhilosophyQuote: 'Resolución de problemas con cabeza fría.',
+    bentoPhilosophyDesc: 'Soy metódico, paciente y altamente analítico. Mantengo la calma durante incidentes críticos y disfruto aportando claridad técnica a problemas de negocio complejos.',
     bentoSkillsTitle: 'TECNOLOGÍAS CLAVE',
     bentoLocalTimeTitle: 'MI HORA LOCAL',
     bentoCTAHead: '¿TIENES UN DESAFÍO?',
-    bentoCTASub: 'Hablemos de cómo optimizar tu producto.',
-    bentoCTAButton: 'CONECTAR AHORA',
+    bentoCTASub: 'Hablemos sobre tu próximo proyecto.',
+    bentoCTAButton: 'INICIAR PROYECTO',
     bentoBioXp: '6.5+ AÑOS XP',
     bentoBioIa: 'INTEGRACIÓN DE IA',
     bentoBioPipelines: 'PIPELINES AUTÓNOMOS',
@@ -118,30 +120,42 @@ const translations: Record<Language, TranslationSchema> = {
     projShowcasePoint2: 'Agentes de IA (DeepSeek)',
     projShowcasePoint3: 'APIs Customizadas',
     projShowcaseFooter: 'Proyecto Activo',
+    projShowcaseViewLink: 'Ver Proyecto',
     projects: [
       {
         title: 'FlowBot',
         subtitle: 'Agente autónomo de captación y soporte omnicanal',
         stack: ['Laravel', 'N8N', 'Tailwind', 'Docker', 'DeepSeek LLM', 'Whisper API', 'Ollama'],
-        detail: 'Construí un flujo conversacional inteligente integrando WhatsApp y correo electrónico alimentado por DeepSeek. Implementé Whisper para la transcripción y procesamiento contextual de audios, y Ollama para el análisis de imágenes adjuntas. Logré parametrizar las directivas del agente para eliminar alucinaciones y optimizar costos de tokens en consultas en tiempo real.'
+        detail: 'Construí un flujo conversacional inteligente integrando WhatsApp y correo electrónico alimentado por DeepSeek. Implementé Whisper para la transcripción y procesamiento contextual de audios, y Ollama para el análisis de imágenes adjuntas. Logré parametrizar las directivas del agente para eliminar alucinaciones y optimizar costos de tokens en consultas en tiempo real.',
+        link: 'https://flowbot.nevox.pro'
       },
       {
         title: 'CompassionU',
         subtitle: 'Pasarela de pagos personalizada y suscripciones recurrentes',
         stack: ['PHP', 'WordPress', 'Clover API', 'WooCommerce Subscriptions'],
-        detail: 'Ante la inoperabilidad del plugin oficial de Clover y su documentación inconclusa, desarrollé una integración nativa personalizada desde cero con WooCommerce Subscriptions. Diseñé y programé un frontend modular a medida que garantiza flujos transaccionales seguros y fluidos para suscripciones recurrentes.'
+        detail: 'Ante la inoperabilidad del plugin oficial de Clover y su documentación inconclusa, desarrollé una integración nativa personalizada desde cero con WooCommerce Subscriptions utilizando hooks de WordPress. Diseñé y programé un frontend modular a medida que garantiza flujos transaccionales seguros y fluidos para suscripciones recurrentes.',
+        link: 'https://compassionu.app/'
       },
       {
         title: 'DJB',
         subtitle: 'Rediseño y migración de base de datos legacy',
         stack: ['PHP', 'WordPress', 'MySQL'],
-        detail: 'Lideré el rediseño integral y la migración masiva de una base de datos histórica sin perder posicionamiento SEO ni integridad de los datos.'
+        detail: 'Lideré el rediseño integral y la migración masiva de una base de datos histórica sin perder posicionamiento SEO ni integridad de los datos, construyendo un tema a medida desde cero.',
+        link: 'https://djb.com'
       },
       {
         title: 'Pavistamp',
         subtitle: 'Estructura modular para catálogo corporativo',
-        stack: ['PHP', 'WordPress', 'Custom Post Types'],
-        detail: 'Desarrollé un tema customizado robusto utilizando Custom Post Types y campos avanzados para permitir al cliente gestionar autónomamente un inventario masivo de productos.'
+        stack: ['PHP', 'WordPress', 'Custom Post Types', 'ACF Pro'],
+        detail: 'Desarrollé un tema customizado robusto en WordPress utilizando Custom Post Types y campos avanzados (ACF Pro) para permitir al cliente gestionar autónomamente un inventario masivo de productos sin depender de builders genéricos.',
+        link: 'https://pavistamp.com'
+      },
+      {
+        title: 'Malabar Ingredients',
+        subtitle: 'E-commerce B2B/B2C y catálogo mayorista a medida',
+        stack: ['PHP', 'WordPress', 'WooCommerce', 'B2B Wholesale'],
+        detail: 'Desarrollo de plataforma e-commerce híbrida con WooCommerce, integrando flujos de compra especializados para mayoristas y clientes finales. Implementé un tema personalizado enfocado en alto rendimiento y optimización de conversión.',
+        link: 'https://malabaringredients.com/'
       }
     ],
     experience: [
@@ -161,8 +175,8 @@ const translations: Record<Language, TranslationSchema> = {
         company: 'Proyecto Online',
         period: '2021 - Mayo 2022',
         bullets: [
-          'Desarrollo de módulos e integraciones backend personalizadas en WordPress/PHP y Django, extendiendo la funcionalidad de sitios corporativos y e-commerce.',
-          'Maquetación responsiva e interactiva de landing pages orientadas a conversión, aplicando estándares de accesibilidad y SEO técnico.',
+          'Desarrollo de módulos e integraciones backend personalizadas en WordPress/PHP, con dominio profundo de hooks, creación de plugins a medida y estructuras complejas con ACF.',
+          'Maquetación responsiva e interactiva de landing pages orientadas a conversión, aplicando estándares de accesibilidad y SEO técnico en temas personalizados.',
           'Creación de pipelines de sincronización automática que conectaban campañas de leads directamente con CRMs internos en tiempo real.'
         ]
       }
@@ -187,26 +201,26 @@ const translations: Record<Language, TranslationSchema> = {
     navExperience: 'Experience',
     navProjects: 'Projects',
     navContact: 'Contact',
-    heroTitle: 'Building automated systems & high-performance web applications.',
-    heroSubtitle: 'Web Developer specializing in process automation and full-stack solutions.',
-    heroBio: 'With over 6.5 years of experience, I connect frontend interfaces with robust backend architectures, integrating AI models and autonomous pipelines to eliminate operational inefficiencies.',
-    heroViewProjects: 'View projects',
+    heroTitle: 'I build robust software and automate B2B operations.',
+    heroSubtitle: 'Full-Stack Developer specializing in Advanced WordPress, Laravel, and automation.',
+    heroBio: 'I transform manual processes into autonomous pipelines and design web architectures that scale. I connect complex systems (CRMs, payment gateways, AI models) to make businesses run efficiently.',
+    heroViewProjects: 'View Work',
     availableTag: 'Valencia, Venezuela',
     aboutTitle: 'About Me',
     aboutSubtitle: 'A LITTLE MORE ABOUT ME',
-    aboutBio: "Hello! I'm Edixon Serrano. Throughout my developer journey, I have specialized in building robust, scalable software with a strong emphasis on automating operational processes. I enjoy solving complex logic problems on the backend, designing clean APIs, and coding polished, interactive user interfaces on the frontend. Outside of the code editor, I play the part of a multi-instrumentalist in training: I love to sing (mostly in the shower) and I try my hand at the guitar, bass, and the Venezuelan cuatro.",
+    aboutBio: "I'm Edixon Serrano, a developer who loves solving business problems through technology. I specialize in solid backend architectures (PHP/Laravel) and possess deep expertise in WordPress (custom theme/plugin development, advanced hook manipulation, and complex data structures using ACF Pro). My true superpower is automation: I wire together APIs, databases, and AI models to eliminate operational friction. When I'm not writing code, I'm trying to master the guitar, bass, or the Venezuelan cuatro (with varying degrees of success).",
     experienceTitle: 'Pathways',
     experienceSubtitle: 'PROFESSIONAL EXPERIENCE',
     projectsTitle: 'Projects',
     projectsSubtitle: 'FEATURED CASE STUDIES',
     bentoPhilosophyTitle: 'HUMAN APPROACH',
-    bentoPhilosophyQuote: 'Calmness and resolution under pressure.',
-    bentoPhilosophyDesc: 'I am a highly analytical, patient problem-solver. I thrive when sharing knowledge with fellow developers and maintain a cool, focused head during high-stress deployments or technical incidents.',
+    bentoPhilosophyQuote: 'Clear-headed problem solving.',
+    bentoPhilosophyDesc: 'I am highly analytical, patient, and methodical. I stay calm during critical incidents and enjoy bringing technical clarity to complex business challenges.',
     bentoSkillsTitle: 'KEY TECH STACK',
     bentoLocalTimeTitle: 'MY LOCAL TIME',
     bentoCTAHead: 'HAVE A CHALLENGE?',
-    bentoCTASub: "Let's talk about optimizing your product.",
-    bentoCTAButton: 'CONNECT NOW',
+    bentoCTASub: "Let's talk about your next project.",
+    bentoCTAButton: 'START A PROJECT',
     bentoBioXp: '6.5+ YEARS XP',
     bentoBioIa: 'AI INTEGRATION',
     bentoBioPipelines: 'AUTONOMOUS PIPELINES',
@@ -223,30 +237,42 @@ const translations: Record<Language, TranslationSchema> = {
     projShowcasePoint2: 'AI Agents (DeepSeek)',
     projShowcasePoint3: 'Custom Core APIs',
     projShowcaseFooter: 'Active Project',
+    projShowcaseViewLink: 'View Project',
     projects: [
       {
         title: 'FlowBot',
         subtitle: 'Autonomous omnichannel support and acquisition agent',
         stack: ['Laravel', 'N8N', 'Tailwind', 'Docker', 'DeepSeek LLM', 'Whisper API', 'Ollama'],
-        detail: 'Built an intelligent conversational flow integrating WhatsApp and Email powered by DeepSeek. Implemented Whisper for audio message transcriptions and Ollama for computer-vision analysis on attachments. Parameterized prompt configurations to prevent hallucinations and optimize real-time token usage.'
+        detail: 'Built an intelligent conversational flow integrating WhatsApp and Email powered by DeepSeek. Implemented Whisper for audio message transcriptions and Ollama for computer-vision analysis on attachments. Parameterized prompt configurations to prevent hallucinations and optimize real-time token usage.',
+        link: 'https://flowbot.nevox.pro'
       },
       {
         title: 'CompassionU',
         subtitle: 'Custom payment gateway and recurring subscription system',
         stack: ['PHP', 'WordPress', 'Clover API', 'WooCommerce Subscriptions'],
-        detail: 'Overcoming a broken native Clover plugin and lacking documentation, I engineered a custom integration from scratch with WooCommerce Subscriptions. Designed and built a secure, custom frontend ensuring flawless transactional user flows for recurring subscribers.'
+        detail: 'Overcoming a broken native Clover plugin and lacking documentation, I engineered a custom integration from scratch with WooCommerce Subscriptions using advanced WordPress hooks. Designed and built a secure, custom frontend ensuring flawless transactional user flows for recurring subscribers.',
+        link: 'https://compassionu.app/'
       },
       {
         title: 'DJB',
         subtitle: 'Redesign and legacy database migration',
         stack: ['PHP', 'WordPress', 'MySQL'],
-        detail: 'Led the complete structural redesign and massive legacy data migration to a modernized system without compromising SEO rankings or data integrity.'
+        detail: 'Led the complete structural redesign and massive legacy data migration to a modernized system without compromising SEO rankings or data integrity, building a bespoke theme from scratch.',
+        link: 'https://djb.com'
       },
       {
         title: 'Pavistamp',
         subtitle: 'Modular custom corporate catalog platform',
-        stack: ['PHP', 'WordPress', 'Custom Post Types'],
-        detail: 'Developed a robust custom theme utilizing Custom Post Types and advanced metadata structures, enabling the client to autonomously manage their corporate catalog.'
+        stack: ['PHP', 'WordPress', 'Custom Post Types', 'ACF Pro'],
+        detail: 'Developed a robust custom theme utilizing Custom Post Types and advanced metadata structures (ACF Pro), enabling the client to autonomously manage their massive corporate catalog without relying on generic page builders.',
+        link: 'https://pavistamp.com'
+      },
+      {
+        title: 'Malabar Ingredients',
+        subtitle: 'B2B/B2C E-commerce and custom wholesale catalog',
+        stack: ['PHP', 'WordPress', 'WooCommerce', 'B2B Wholesale'],
+        detail: 'Engineered a hybrid B2B/B2C e-commerce platform using WooCommerce, integrating specialized purchasing flows for wholesale clients. Built a custom theme deeply focused on high performance and conversion optimization.',
+        link: 'https://malabaringredients.com/'
       }
     ],
     experience: [
@@ -266,8 +292,8 @@ const translations: Record<Language, TranslationSchema> = {
         company: 'Proyecto Online',
         period: '2021 - May 2022',
         bullets: [
-          'Developed backend modules and custom integrations using WordPress/PHP and Django, extending corporate and e-commerce functionalities.',
-          'Built responsive, high-converting landing pages applying accessibility standards and technical SEO optimization.',
+          'Developed custom backend modules and integrations using WordPress/PHP, with deep expertise in hooks, custom plugin development, and complex data modeling with ACF.',
+          'Built responsive, high-converting landing pages applying accessibility standards and technical SEO optimization in completely bespoke themes.',
           'Created real-time automated sync pipelines linking advertising leads directly into internal CRMs.'
         ]
       }

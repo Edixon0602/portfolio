@@ -52,14 +52,13 @@ export const BentoGrid: React.FC = () => {
   <div className="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-6xl mx-auto px-6">
    {/* 1. Main Bio Card (col-span-2) */}
    <div className="bento-card md:col-span-2 p-8 flex flex-col justify-between min-h-[300px] relative overflow-hidden group">
-    <div className="absolute -top-12 -right-12 w-48 h-48 bg-accent-mint/5 blur-[80px] rounded-full group-hover:bg-accent-mint/10 transition-colors"></div>
 
     <div>
      <h2 className="text-3xl font-extrabold tracking-tight text-white mb-4">
       {language === "es" ? (
        <>
         Desarrollo Full-Stack & <br />
-        <span className="italic-serif text-accent-lavender">
+        <span className="italic-accent">
          Automatización
         </span>{" "}
         de procesos.
@@ -68,7 +67,7 @@ export const BentoGrid: React.FC = () => {
        <>
         Full-Stack Development & <br />
         Process{" "}
-        <span className="italic-serif text-accent-lavender">Automation</span>.
+        <span className="italic-accent">Automation</span>.
        </>
       )}
      </h2>
@@ -154,9 +153,8 @@ export const BentoGrid: React.FC = () => {
     </div>
    </div>
 
-   {/* 5. CTA Project Card / Calendar (col-span-2) */}
+   {/* 5. CTA Project Card (col-span-2) */}
    <div className="bento-card md:col-span-2 p-8 flex flex-col justify-between min-h-[220px] relative overflow-hidden group">
-    <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-accent-mint/5 blur-[80px] rounded-full group-hover:bg-accent-mint/10 transition-colors"></div>
 
     <div>
      <h3 className="text-xs tracking-widest text-accent-mint uppercase font-mono mb-2">
@@ -169,7 +167,7 @@ export const BentoGrid: React.FC = () => {
      {/* Social icons */}
      <div className="flex gap-3 text-text-muted">
       <a
-       href="mailto:serrano@sedev.nevox.pro"
+       href="mailto:edixon@serranodev.space"
        className="hover:text-accent-mint transition-colors p-2 bg-white/5 rounded-full border border-white/5"
        title="Email"
       >
@@ -239,7 +237,7 @@ export const BentoGrid: React.FC = () => {
      </div>
 
      <a
-      href="mailto:serrano@sedev.nevox.pro"
+      href="mailto:edixon@serranodev.space"
       className="flex items-center gap-2 px-4 py-2 bg-accent-mint text-black font-bold text-xs uppercase tracking-wider rounded-full hover:scale-105 transition-all shadow-[0_5px_15px_rgba(0,245,195,0.2)]"
      >
       {t.bentoCTAButton}

@@ -21,11 +21,8 @@ const MainLayout: React.FC<{ onNavigate: (path: string) => void }> = ({ onNaviga
    <div
     className={`transition-all duration-1000 ${loaderEnded ? "opacity-100" : "opacity-0 pointer-events-none"}`}
    >
-    {/* Background Grids & Radial Glow Blobs */}
+    {/* Background Grids */}
     <div className="absolute inset-0 mesh-grid opacity-15 pointer-events-none"></div>
-    <div className="absolute top-[10%] left-[-10%] w-[600px] h-[600px] bg-accent-lavender/5 blur-[150px] rounded-full pointer-events-none"></div>
-    <div className="absolute top-[40%] right-[-10%] w-[500px] h-[500px] bg-accent-mint/5 blur-[150px] rounded-full pointer-events-none"></div>
-    <div className="absolute bottom-[10%] left-[20%] w-[600px] h-[600px] bg-accent-lavender/5 blur-[150px] rounded-full pointer-events-none"></div>
 
     {/* 2. Navigation Bar */}
     <nav className="fixed top-0 left-0 right-0 z-40 bg-black/60 backdrop-blur-xl border-b border-white/5 px-6 py-4">
@@ -93,19 +90,13 @@ const MainLayout: React.FC<{ onNavigate: (path: string) => void }> = ({ onNaviga
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">
            {language === "es" ? (
             <>
-             Construyendo sistemas automatizados y webs de <br />
-             <span className="italic-serif text-accent-lavender">
-              alto rendimiento
-             </span>
-             .
+             Construyo software robusto y automatizo <br />
+             <span className="italic-accent">procesos operativos</span>.
             </>
            ) : (
             <>
-             Building automated systems & high-performance <br />
-             <span className="italic-serif text-accent-lavender">
-              web applications
-             </span>
-             .
+             I build robust software and automate <br />
+             <span className="italic-accent">B2B systems</span>.
             </>
            )}
           </h1>
@@ -151,23 +142,20 @@ const MainLayout: React.FC<{ onNavigate: (path: string) => void }> = ({ onNaviga
         {/* Glow ring in background */}
         <div className="absolute inset-0 bg-gradient-to-tr from-accent-mint to-accent-lavender opacity-20 blur-2xl rounded-full scale-95 group-hover:opacity-40 transition-opacity duration-500"></div>
 
-        {/* Liquid picture container */}
-        <div className="relative w-full h-full border border-white/10 bg-bg-secondary p-3 liquid-profile overflow-hidden flex items-center justify-center shadow-2xl">
+        {/* Clean picture container */}
+        <div className="relative w-full h-full border border-white/10 bg-bg-secondary p-3 clean-profile overflow-hidden flex items-center justify-center shadow-2xl">
          <img
           src="/edixon.png"
           alt="Edixon Serrano"
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 animate-[morph_8s_ease-in-out_infinite]"
-          style={{ borderRadius: "60% 40% 30% 70% / 60% 30% 70% 40%" }}
+          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
           onError={(e) => {
            e.currentTarget.style.display = "none";
            const parent = e.currentTarget.parentElement;
            if (parent) {
             const fallbackDiv = document.createElement("div");
             fallbackDiv.className =
-             "w-full h-full flex flex-col items-center justify-center text-center p-4 bg-gradient-to-br from-bg-secondary to-black border border-white/5";
-            fallbackDiv.style.borderRadius =
-             "60% 40% 30% 70% / 60% 30% 70% 40%";
-            fallbackDiv.innerHTML = `<span class="text-3xl font-extrabold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-accent-mint to-accent-lavender">ES</span><p class="text-[10px] uppercase font-mono tracking-widest text-text-muted mt-2">Pon tu foto en /public/foto.jpg</p>`;
+             "w-full h-full flex flex-col items-center justify-center text-center p-4 bg-gradient-to-br from-bg-secondary to-black border border-white/5 rounded-[12px]";
+            fallbackDiv.innerHTML = `<span class="text-3xl font-extrabold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-accent-mint to-accent-lavender">ES</span>`;
             parent.appendChild(fallbackDiv);
            }
           }}
@@ -183,7 +171,7 @@ const MainLayout: React.FC<{ onNavigate: (path: string) => void }> = ({ onNaviga
        </span>
        <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6">
         {language === "es" ? "Sobre" : "About"}{" "}
-        <span className="italic-serif text-accent-lavender">
+        <span className="italic-accent text-accent-lavender">
          {language === "es" ? "Mí" : "Me"}
         </span>
        </h2>
@@ -197,10 +185,10 @@ const MainLayout: React.FC<{ onNavigate: (path: string) => void }> = ({ onNaviga
           Email
          </h4>
          <a
-          href="mailto:serrano@sedev.nevox.pro"
+          href="mailto:edixon@serranodev.space"
           className="hover:text-accent-mint transition-colors"
          >
-          serrano@sedev.nevox.pro
+          edixon@serranodev.space
          </a>
         </div>
         <div>
@@ -232,7 +220,7 @@ const MainLayout: React.FC<{ onNavigate: (path: string) => void }> = ({ onNaviga
       </span>
       <h2 className="text-4xl md:text-5xl font-extrabold text-white">
        Trayectoria{" "}
-       <span className="italic-serif text-accent-lavender">Profesional</span>
+       <span className="italic-accent text-accent-lavender">Profesional</span>
       </h2>
      </div>
 
@@ -292,7 +280,7 @@ const MainLayout: React.FC<{ onNavigate: (path: string) => void }> = ({ onNaviga
         TikTok
        </a>
        <a
-        href="mailto:serrano@sedev.nevox.pro"
+        href="mailto:edixon@serranodev.space"
         className="hover:text-accent-mint transition-colors"
        >
         Email

@@ -38,3 +38,10 @@ Thumbs.db
 *.pdf
 !/public/Guia_Entrenamiento_IA.pdf
 /custom_cvs/
+
+cvs/
+
+# CV Files
+generate_cv_*.py
+*cv*.pdf
+*resume*.pdf
